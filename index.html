@@ -16,6 +16,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#concerns">Privacy Concerns</a></li>
                 <li><a href="#petition">Petition</a></li>
+                <li><a href="#account-recovery">Account Recovery</a></li>
                 <li><a href="login.html">Login</a></li>
                 <li><a href="signup.html">Sign Up</a></li>
             </ul>
@@ -29,6 +30,7 @@
             <img src="images/no-to-digital-id.jpeg" alt="Say No to Digital ID campaign illustration" width="600">
             <div class="hero-actions">
                 <a href="#petition" class="btn">Support Our Campaign</a>
+                <a href="#account-recovery" class="btn">Explore Account Recovery</a>
             </div>
         </section>
 
@@ -83,10 +85,47 @@
             <p>Create a demonstration account or log in to explore the website.</p>
             <a href="login.html" class="btn">Login</a>
             <a href="signup.html" class="btn">Sign Up</a>
+            <a href="forgot-password.html" class="btn">Forgot Password?</a>
         </section>
 
+        <section id="account-recovery" class="recovery-section">
+            <h2>Account Recovery Centre</h2>
+            <p>Lost access to your account? Explore the recovery demonstration without providing real account details.</p>
+            <div class="recovery-options">
+                <article class="recovery-card">
+                    <h3>Forgot Password?</h3>
+                    <p>Start a simulated password reset.</p>
+                    <a href="forgot-password.html" class="btn">Reset Password</a>
+                </article>
+                <article class="recovery-card">
+                    <h3>How Can We Reach You?</h3>
+                    <p>Choose a recovery method for this demonstration.</p>
+                    <a href="#contact-recovery" class="btn">Recovery Options</a>
+                </article>
+                <article class="recovery-card">
+                    <h3>Restricted Recovery Session (RRS)</h3>
+                    <p>Preview limited-access recovery. This demo does not grant real account permissions.</p>
+                    <a href="rrs.html" class="btn">Explore RRS</a>
+                </article>
+            </div>
         </section>
 
+        <section id="contact-recovery">
+            <h2>How Can We Reach You?</h2>
+            <p>Select a recovery option. This demonstration does not send codes or verify account ownership.</p>
+            <form id="recoveryForm">
+                <fieldset>
+                    <legend>Choose an available recovery method</legend>
+                    <label><input type="radio" name="recoveryMethod" value="email" required> Recovery Email</label>
+                    <label><input type="radio" name="recoveryMethod" value="phone"> Recovery Phone Number</label>
+                    <label><input type="radio" name="recoveryMethod" value="device"> Trusted Device</label>
+                    <label><input type="radio" name="recoveryMethod" value="manual"> I Cannot Access These Methods</label>
+                </fieldset>
+                <button type="submit">Continue Recovery Demo</button>
+            </form>
+            <p id="recoveryMessage" role="status" aria-live="polite"></p>
+            <p>Real recovery requires server-side ownership verification before any restricted session can be issued.</p>
+        </section>
     </main>
 
     <footer>
