@@ -1,22 +1,16 @@
 <!DOCTYPE html>
 <html lang="en-AU">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Say No to Digital ID</title>
-
+    <meta name="description" content="A fictional privacy advocacy and account recovery demonstration website.">
+    <title>Say No to Digital ID | Privacy Before Identity</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-    <!-- Navigation -->
     <header>
-        <nav>
+        <nav aria-label="Main navigation">
             <h2>Privacy Before Identity</h2>
-
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -28,217 +22,80 @@
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <main>
-
-        <section class="hero">
-
-            <h1>
-                Say <span>No</span> to Digital ID
-            </h1>
-
+        <section class="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">Say <span>No</span> to Digital ID</h1>
             <p>Your identity belongs to you.</p>
-
-            <img
-                src="images/no-to-digital-id.jpeg"
-                alt="Say No to Digital ID campaign"
-                width="600"
-            >
-
-            <br><br>
-
-            <a href="#petition" class="btn">
-                Support Our Campaign
-            </a>
-
-        </section>
-
-        <!-- About Section -->
-        <section id="about">
-
-            <h2>Why Privacy Matters</h2>
-
-            <p>
-                We believe individuals should have control
-                over their personal information.
-
-                Our fictional campaign promotes privacy,
-                freedom of choice and alternatives to
-                mandatory Digital ID systems.
-            </p>
-
-            <img
-                src="images/digital-identification.jpeg"
-                alt="Digital identification technology"
-                width="400"
-                loading="lazy"
-            >
-
-        </section>
-
-        <!-- Privacy Concerns -->
-        <section id="concerns">
-
-            <h2>Explore Privacy Concerns</h2>
-
-            <div class="image-gallery">
-
-                <article>
-                    <img
-                        src="images/agenda-2030.jpeg"
-                        alt="Public policy and digital governance"
-                        width="350"
-                        loading="lazy"
-                    >
-
-                    <h3>Government Accountability</h3>
-
-                    <p>
-                        Explore questions about government
-                        transparency, digital governance
-                        and individual rights.
-                    </p>
-                </article>
-
-                <article>
-                    <img
-                        src="images/cyber-attack.jpeg"
-                        alt="Cybersecurity attack illustration"
-                        width="350"
-                        loading="lazy"
-                    >
-
-                    <h3>Cybersecurity Threats</h3>
-
-                    <p>
-                        Understand the risks of data breaches,
-                        identity theft and unauthorised access.
-                    </p>
-                </article>
-
-                <article>
-                    <img
-                        src="images/cyber-fight.jpeg"
-                        alt="Cybersecurity defence illustration"
-                        width="350"
-                        loading="lazy"
-                    >
-
-                    <h3>Cybersecurity Protection</h3>
-
-                    <p>
-                        Learn why security engineering,
-                        incident response and human oversight
-                        remain important.
-                    </p>
-                </article>
-
-                <article>
-                    <img
-                        src="images/hand-bars.jpeg"
-                        alt="Symbolic image representing freedom"
-                        width="350"
-                        loading="lazy"
-                    >
-
-                    <h3>Freedom of Choice</h3>
-
-                    <p>
-                        People should have accessible
-                        alternatives to compulsory
-                        digital identity verification.
-                    </p>
-                </article>
-
+            <img src="images/no-to-digital-id.jpeg" alt="Say No to Digital ID campaign illustration" width="600">
+            <div class="hero-actions">
+                <a href="#petition" class="btn">Support Our Campaign</a>
             </div>
-
         </section>
 
-        <!-- Petition Section -->
+        <section id="about">
+            <h2>Why Privacy Matters</h2>
+            <p>We believe individuals should have control over their personal information. Our fictional campaign promotes privacy, freedom of choice and alternatives to mandatory Digital ID systems.</p>
+            <img src="images/digital-identification.jpeg" alt="Digital identification technology illustration" width="400" loading="lazy">
+        </section>
+
+        <section id="concerns">
+            <h2>Explore Privacy Concerns</h2>
+            <div class="image-gallery">
+                <article>
+                    <img src="images/agenda-2030.jpeg" alt="Public policy and digital governance illustration" width="350" loading="lazy">
+                    <h3>Government Accountability</h3>
+                    <p>Explore questions about government transparency, digital governance and individual rights.</p>
+                </article>
+                <article>
+                    <img src="images/cyber-attack.jpeg" alt="Cybersecurity attack illustration" width="350" loading="lazy">
+                    <h3>Cybersecurity Threats</h3>
+                    <p>Understand the risks of data breaches, identity theft and unauthorised access.</p>
+                </article>
+                <article>
+                    <img src="images/cyber-fight.jpeg" alt="Cybersecurity defence illustration" width="350" loading="lazy">
+                    <h3>Cybersecurity Protection</h3>
+                    <p>Learn why security engineering, incident response and human oversight remain important.</p>
+                </article>
+                <article>
+                    <img src="images/hand-bars.jpeg" alt="Symbolic image representing freedom" width="350" loading="lazy">
+                    <h3>Freedom of Choice</h3>
+                    <p>People should have accessible alternatives to compulsory digital identity verification.</p>
+                </article>
+            </div>
+        </section>
+
         <section id="petition">
-
             <h2>Support Our Campaign</h2>
-
             <p>Your privacy. Your identity. Your choice.</p>
-
+            <p>This is a fictional demonstration. No signatures are collected.</p>
             <form id="petitionForm">
-
-                <label for="name">Full Name</label>
-
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    required
-                >
-
-                <label for="email">Email Address</label>
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    required
-                >
-
-                <button type="submit">
-                    Support the Campaign
-                </button>
-
+                <label for="petitionName">Full Name</label>
+                <input type="text" id="petitionName" name="name" autocomplete="name" required>
+                <label for="petitionEmail">Email Address</label>
+                <input type="email" id="petitionEmail" name="email" autocomplete="email" required>
+                <button type="submit">Support the Campaign</button>
             </form>
-
-            <p id="success"
-               style="display: none;"
-               role="status">
-
-                Thank you for supporting our mock campaign!
-                No information has been submitted.
-
-            </p>
-
+            <p id="success" hidden role="status">Thank you for supporting our mock campaign! No information has been submitted.</p>
         </section>
 
-        <!-- Authentication -->
         <section id="account">
-
             <h2>Join Our Community</h2>
-
-            <p>
-                Create a demonstration account
-                or log in to explore the website.
-            </p>
-
-            <a href="login.html" class="btn">
-                Login
-            </a>
-
-            <a href="signup.html" class="btn">
-                Sign Up
-            </a>
+            <p>Create a demonstration account or log in to explore the website.</p>
+            <a href="login.html" class="btn">Login</a>
+            <a href="signup.html" class="btn">Sign Up</a>
+        </section>
 
         </section>
 
     </main>
 
-    <!-- Footer -->
     <footer>
-
-        <p>
-            &copy; 2026 Privacy Before Identity
-        </p>
-
-        <p>
-            Fictional educational campaign website.
-        </p>
-
+        <p>&copy; 2026 Privacy Before Identity</p>
+        <p>Fictional educational campaign website. No real petition or account recovery is performed on this page.</p>
     </footer>
 
-    <!-- JavaScript -->
-    <script src="js/dom.js"></script>
-    <script src="js/auth.js"></script>
-    <script src="js/javascript.js"></script>
-    <script src="js/jquery.js"></script>
+    <script src="js/dom.js" defer></script>
+    <script src="js/javascript.js" defer></script>
     <script src="js/recovery.js" defer></script>
-
 </body>
 </html>
