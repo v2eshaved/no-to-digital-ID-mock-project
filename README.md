@@ -8,7 +8,3 @@ This is a opposition mock website no to Digital ID where it implements features 
 
 <img width="720" height="636" alt="cyber-attack" src="https://github.com/user-attachments/assets/5fdff4dd-126f-4fa1-b611-09b637736858" />
 
-
-
-<img width="540" height="1200" alt="cyber-fight" src="https://github.com/user-attachments/assets/170e6389-f34a-4ca3-9610-935eeb1162ae" />
-
